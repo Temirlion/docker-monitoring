@@ -2,7 +2,7 @@
 
 A self-hosted monitoring stack for a Linux host and its Docker containers, deployed with one `docker compose up -d`. Prometheus collects metrics, Grafana shows them on a ready-made dashboard that is provisioned from code, and a blackbox probe checks internet availability against four independent targets.
 
-Built and tested on a Linux laptop (Ubuntu Server 20.04, Docker Engine 28.0.2, Docker Compose v2.34.0, kernel 5.4), monitoring the host and a real 6-container application running 24/7.
+Built and tested on a Linux (Ubuntu Server), monitoring the host and a real 6-container application running 24/7.
 
 ## Screenshots
 
@@ -59,7 +59,7 @@ The internet is considered **up if at least one** target answers, so one unreach
 Requirements: Linux host, Docker Engine and Docker Compose v2, Python 3 (only to regenerate the dashboard).
 
 ```bash
-git clone <repo-url> docker-monitoring
+git clone https://github.com/Temirlion/docker-monitoring.git docker-monitoring
 cd docker-monitoring
 cp .env.example .env
 nano .env                # set GRAFANA_ADMIN_PASSWORD
